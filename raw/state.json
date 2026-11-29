@@ -1,73 +1,73 @@
 {
   "bolt_pricing": {
-    "bytes": 191947,
-    "date": "2026-11-28",
-    "file": "2026-11-28/bolt_pricing.html.gz",
-    "gz_bytes": 31363,
-    "sha256": "259258a0672d85bae108b9f890e186a5158aafd9633a83ca2cdf68f79d0e330f"
+    "bytes": 131733,
+    "date": "2026-11-29",
+    "file": "2026-11-29/bolt_pricing.html.gz",
+    "gz_bytes": 28345,
+    "sha256": "ea7abade2f4a4944a28afdde2626fdb9a68ce44ae396139739bcb8de95b2e418"
   },
   "cursor_pricing": {
-    "bytes": 330192,
-    "date": "2026-11-28",
-    "file": "2026-11-28/cursor_pricing.html.gz",
-    "gz_bytes": 42333,
-    "sha256": "0002ff275ea98f28fbb66bdb10dcf3fa4f1672f610c036f909bb77df1fcf2666"
+    "bytes": 331726,
+    "date": "2026-11-29",
+    "file": "2026-11-29/cursor_pricing.html.gz",
+    "gz_bytes": 42413,
+    "sha256": "4d497b2db29a851678402b38fea94c9fe3029a563a45773188c601f8cbb29b6f"
   },
   "datafast": {
     "bytes": 292231,
-    "date": "2026-11-28",
-    "file": "2026-11-28/datafast.html.gz",
-    "gz_bytes": 43835,
-    "sha256": "d81f14d4e4060b223c4fed0520fd5c378b8401a76531ba484f35d194286e7760"
+    "date": "2026-11-29",
+    "file": "2026-11-29/datafast.html.gz",
+    "gz_bytes": 43838,
+    "sha256": "300fbfa11298413de496de02b0803ef97e9d2ea3bcf17aa7c14da6d1dcfe0dfc"
   },
   "hn_ai_money": {
-    "bytes": 40741,
-    "date": "2026-11-28",
-    "file": "2026-11-28/hn_ai_money.json.gz",
-    "gz_bytes": 8493,
-    "sha256": "4c357b59307fa187e01f657cb7ffc0d34f8c099805d5d53e35aedd4fb8d4bd6a"
+    "bytes": 40720,
+    "date": "2026-11-29",
+    "file": "2026-11-29/hn_ai_money.json.gz",
+    "gz_bytes": 8485,
+    "sha256": "2842d77fe14b2a45463925c98096094080840bf806a73e5bf8cca31b75d0826f"
   },
   "hn_indie_revenue": {
-    "bytes": 88542,
-    "date": "2026-11-28",
-    "file": "2026-11-28/hn_indie_revenue.json.gz",
-    "gz_bytes": 20145,
-    "sha256": "153eddb57c8c84a82253fae5dc5ac72211cfcd93d77b1f58df4e3550ff8d2b6b"
+    "bytes": 88459,
+    "date": "2026-11-29",
+    "file": "2026-11-29/hn_indie_revenue.json.gz",
+    "gz_bytes": 20115,
+    "sha256": "0d9b1d2b42f7235db52a6706132eb29354b90b6c133f19afff24e97bbe7feafb"
   },
   "hn_mrr": {
-    "bytes": 44936,
-    "date": "2026-11-28",
-    "file": "2026-11-28/hn_mrr.json.gz",
-    "gz_bytes": 11403,
-    "sha256": "ed83931db0c27dc9e2971993661b4d0adef9f5af0c6350ea09d9938fca49f713"
+    "bytes": 44926,
+    "date": "2026-11-29",
+    "file": "2026-11-29/hn_mrr.json.gz",
+    "gz_bytes": 11396,
+    "sha256": "8a7f9bccef1d05c10cccc2374cd554d628ea22cda1269cbd62fd24305f0c3e91"
   },
   "hn_vibe_coding": {
-    "bytes": 37798,
-    "date": "2026-11-28",
-    "file": "2026-11-28/hn_vibe_coding.json.gz",
-    "gz_bytes": 9870,
-    "sha256": "2f24e8f468a3d4b5d46ee38d8fa948c480b950954ee76e7074ff7cbcae200d40"
+    "bytes": 37791,
+    "date": "2026-11-29",
+    "file": "2026-11-29/hn_vibe_coding.json.gz",
+    "gz_bytes": 9868,
+    "sha256": "ac877b2a6dce5660f3a7c0a275d38b6c29795a709c6f938e81566b635be12e0f"
   },
   "lovable_pricing": {
-    "bytes": 310680,
-    "date": "2026-11-28",
-    "file": "2026-11-28/lovable_pricing.html.gz",
-    "gz_bytes": 52706,
-    "sha256": "ecd8fa9d314193268ca1ead13576431d867e7969072a54e5de12897424792a0e"
+    "bytes": 310676,
+    "date": "2026-11-29",
+    "file": "2026-11-29/lovable_pricing.html.gz",
+    "gz_bytes": 52721,
+    "sha256": "f85db5f1d5b8a33df77e0601e38e7269dbe46b34234dc3c08a90875de8d9d118"
   },
   "marclou": {
-    "bytes": 665331,
-    "date": "2026-11-28",
-    "file": "2026-11-28/marclou.html.gz",
-    "gz_bytes": 67623,
-    "sha256": "1a28b9dd9dd1f13eeb4a667c6803de069fe3805c8dfb22953fd88edf20665ae2"
+    "bytes": 665322,
+    "date": "2026-11-29",
+    "file": "2026-11-29/marclou.html.gz",
+    "gz_bytes": 68049,
+    "sha256": "db0d997906387210653fb9fe3e99b0c45221e76fda7acd37c8ac27c4576c95b0"
   },
   "v0_pricing": {
     "bytes": 275572,
-    "date": "2026-11-28",
-    "file": "2026-11-28/v0_pricing.html.gz",
+    "date": "2026-11-29",
+    "file": "2026-11-29/v0_pricing.html.gz",
     "gz_bytes": 33581,
-    "sha256": "469de944fd1f490f71d1bbbe16339d80e79d0b9e330471f53e56b54bd67cdf43"
+    "sha256": "4e0ce399e2be26795a5bd8c93e89b6ac4040615487ab4c2765bc50bb6501f620"
   },
   "weijunext": {
     "bytes": 108649,
